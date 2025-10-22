@@ -1,0 +1,8 @@
+Options -Indexes
+# Block access to sensitive folders (example)
+RedirectMatch 403 ^/(config|private|storage)/
+
+# Allow CSS/JS/images normally
+<FilesMatch "\.(css|js|png|jpg|jpeg|gif|svg)$">
+    Require all granted
+</FilesMatch>
